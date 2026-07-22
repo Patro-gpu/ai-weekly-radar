@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "edition": {"id":"2026-07-20","date":"2026-07-20","label":"2026-07-20 周报","status":"published","thesis":"本周噪音多于真进展：优先复测 GPT-5.6，并把 AI 代码审查变成可配置、可隔离、可度量的流水线。","stage":"能力扩张与基础设施补齐","methodologyVersion":"1.0","sourceRunId":"20260720T014546Z-aee075"},
+  "items": [
+    {
+      "id":"gpt-5-6-workflow-upgrade","slug":"gpt-5-6-workflow-upgrade","rank":1,"recommendation":"adopt_now","priorityScore":90,"kind":"product","category":"模型与工作流","title":"用 GPT-5.6 迁移一个高难端到端任务","deck":"编码、浏览、电脑操作和文档交付同步提升；先用真实旧结果做 60 分钟盲评。","verdict":"立即采用","verifiedAt":"2026-07-20","timeToValue":"60 分钟","evidenceLevel":"官方发布与公开评测，含厂商内部采用数据","sourceStatus":"14 天回看项",
+      "translation":{"sourceLanguage":"en","originalTitle":"GPT-5.6: Frontier intelligence that scales with your ambition","approach":"按任务能力、价格、可用性和失败边界重写，不照搬营销标题。"},"media":[],
+      "scores":{"immediate_workflow_impact":5,"ai_native_causality":5,"proven_utility":4,"workflow_reconfiguration":4,"evidence_quality":4,"learning_leverage":5},
+      "gates":{"availabilityConfirmed":true,"reproducibleTest":true,"reversibleTrial":true,"failures":[]},
+      "whyNow":"7 月 9 日已在 ChatGPT、Codex 和 API 上线，编码、研究、文档和单位成本同时改善，值得跨过发布阅读直接做真实任务对照。",
+      "workflow":{"before":"把复杂任务拆成多轮提示并人工搬运中间结果","transition":"提供完整输入、验收清单和旧结果，让模型端到端执行并自检","after":"人集中在证据核对、异常和最终责任，只迁移通过盲评的任务"},
+      "experiment":{"duration":"60 分钟","steps":["选一份已有结果的报告/PDF或代码任务","锁定耗时、关键错误、引用与返工指标","用 GPT-5.6 独立完成一次","隐藏标签按同一清单比较并记录失败类型"],"successMetric":"耗时下降至少 30%，引用质量不降，关键事实错误为 0","stopCondition":"出现捏造来源、关键遗漏、隐私风险或复核成本抵消节省"},
+      "evidence":[{"label":"OpenAI GPT-5.6 官方发布","type":"official_release","url":"https://openai.com/index/gpt-5-6/","note":"可用性、价格、评测与内部采用数据"}],
+      "limitations":["主要效用证据来自厂商，需个人盲评","高难任务的 token 成本与复核成本可能抵消收益"],"tags":["GPT-5.6","Codex","端到端任务","14天回看"]
+    },
+    {
+      "id":"github-copilot-review-config","slug":"github-copilot-review-config","rank":2,"recommendation":"test_this_week","priorityScore":76,"kind":"product","category":"编程自动化","title":"把 AI 代码审查规则放进分支里测试","deck":"Copilot code review 读取头分支指令、使用独立环境并默认隔离网络，适合做一次小仓库对照。","verdict":"本周试用","verifiedAt":"2026-07-20","timeToValue":"45 分钟","evidenceLevel":"官方更新日志与可观察指标","sourceStatus":"主窗口内",
+      "translation":{"sourceLanguage":"en","originalTitle":"Copilot code review: Customization and configurability improvements","approach":"突出可测试规则、运行环境和权限边界，弱化功能清单。"},"media":[],
+      "scores":{"immediate_workflow_impact":4,"ai_native_causality":4,"proven_utility":3,"workflow_reconfiguration":4,"evidence_quality":4,"learning_leverage":4},
+      "gates":{"availabilityConfirmed":true,"reproducibleTest":true,"reversibleTrial":true,"failures":[]},
+      "whyNow":"规则无需先合并即可在 PR 分支验证，依赖、runner 和网络权限也可独立控制，审查从通用评论靠近可治理流水线。",
+      "workflow":{"before":"AI 用通用标准评论，团队难验证规则变化","transition":"在功能分支写三条项目规则并配置审查环境","after":"用误报、漏报和人工采纳记录决定是否保留自动首轮审查"},
+      "experiment":{"duration":"45 分钟","steps":["选一个小 PR 并保存人工首轮审查","在分支加入三条项目特定规则","运行 Copilot code review","对照有效问题、误报和人工耗时"],"successMetric":"至少发现一个人工遗漏的有效问题，且误报不超过有效问题数","stopCondition":"需要过宽网络权限、误报过多或人工复核时间增加"},
+      "evidence":[{"label":"GitHub 可配置代码审查","type":"official_changelog","url":"https://github.blog/changelog/2026-07-17-copilot-code-review-customization-and-configurability-improvements/","note":"分支指令、setup、runner 与防火墙"},{"label":"仓库级 Copilot 指标","type":"official_changelog","url":"https://github.blog/changelog/2026-07-17-repository-level-github-copilot-usage-metrics-generally-available/","note":"可定位 PR 活动，但不是质量指标"}],
+      "limitations":["需要 Copilot 与仓库权限","活动量不能替代缺陷率和交付周期","自托管 runner 暂无默认防火墙"],"tags":["代码审查","AGENTS.md","防火墙","可观测性"]
+    },
+    {
+      "id":"gemini-notebook-cloud-computer","slug":"gemini-notebook-cloud-computer","rank":3,"recommendation":"watch","priorityScore":89,"kind":"product","category":"研究与报告","title":"等待 Gemini Notebook 代码执行落到当前账号","deck":"来源约束研究、原生代码执行和可下载 PDF/表格可能合并成一个工作单元，但当前可用性未确认。","verdict":"继续观察","verifiedAt":"2026-07-20","timeToValue":"账号开放后 45 分钟","evidenceLevel":"官方发布与帮助文档","sourceStatus":"主窗口内",
+      "translation":{"sourceLanguage":"en","originalTitle":"NotebookLM is now Gemini Notebook","approach":"把改名与能力变化分开，只保留代码执行、来源边界和账号条件。"},"media":[],
+      "scores":{"immediate_workflow_impact":5,"ai_native_causality":5,"proven_utility":3,"workflow_reconfiguration":5,"evidence_quality":4,"learning_leverage":5},
+      "gates":{"availabilityConfirmed":false,"reproducibleTest":true,"reversibleTrial":true,"failures":["availability_not_confirmed"]},
+      "whyNow":"代码执行和可下载交付物可把阅读、计算与报告合并，但目前即时开放集中在 AI Ultra 和特定 Workspace。",
+      "workflow":{"before":"在阅读工具、表格和报告编辑器之间搬运数据","transition":"在来源约束 notebook 中运行分析并生成交付物","after":"保留逐条引用和计算结果，再人工验收最终报告"},
+      "experiment":{"duration":"45 分钟","steps":["等待当前账号出现代码执行","导入一份含表格的真实 PDF","要求生成计算表和一页报告","逐项核对引用与数字"],"successMetric":"数字与引用全部可回溯，且减少一次以上跨工具搬运","stopCondition":"账号不可用、地区受限或生成物无法编辑核验"},
+      "evidence":[{"label":"Gemini Notebook 官方更新","type":"official_release","url":"https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/","note":"代码执行、方案与滚动开放条件"}],
+      "limitations":["当前账号和地区可用性未确认","3000 万用户/60 万组织为厂商口径，不能证明本次新能力留存"],"tags":["Gemini Notebook","PDF","代码执行","观察"]
+    },
+    {
+      "id":"claude-for-teachers","slug":"claude-for-teachers","rank":4,"recommendation":"watch","priorityScore":77,"kind":"product","category":"教学","title":"观察课程标准到课后反馈的教师闭环","deck":"Claude for Teachers 把备课、差异化、学情文件和定时复盘连起来，但仅限美国经验证教师。","verdict":"继续观察","verifiedAt":"2026-07-20","timeToValue":"地区开放后 60 分钟","evidenceLevel":"官方发布，结果证据待试点","sourceStatus":"主窗口内",
+      "translation":{"sourceLanguage":"en","originalTitle":"Introducing Claude for Teachers","approach":"按教师任务闭环重写，明确美国 K-12 限定和结果证据缺口。"},"media":[],
+      "scores":{"immediate_workflow_impact":4,"ai_native_causality":5,"proven_utility":2,"workflow_reconfiguration":4,"evidence_quality":4,"learning_leverage":5},
+      "gates":{"availabilityConfirmed":false,"reproducibleTest":false,"reversibleTrial":true,"failures":["availability_not_confirmed","reproducible_test_missing"]},
+      "whyNow":"它把课程资源、教学技能、学情数据和每天定时复盘接成完整教师工作单元，方向与一对一教学高度相关。",
+      "workflow":{"before":"备课、分层练习和课后反馈分别处理","transition":"用同一课程标准和学情数据生成材料并定时复盘","after":"教师审核差异化方案，把时间留给讲解和反馈"},
+      "experiment":{"duration":"60 分钟","steps":["等待地区与身份开放","导入一份脱敏学情和现有讲义","生成提高版分层练习与次日反馈","与人工版本比较难度和错误"],"successMetric":"材料难度匹配且事实错误为 0，人工整理时间下降 30%","stopCondition":"学生数据边界不清、地区不可用或材料难度漂移"},
+      "evidence":[{"label":"Anthropic Claude for Teachers","type":"official_release","url":"https://www.anthropic.com/news/claude-for-teachers","note":"资格、教学技能、连接器、隐私与试点计划"}],
+      "limitations":["仅美国经验证 K-12 教师可用","学习结果和教师留存尚待独立评估"],"tags":["教学","课程标准","学情","观察"]
+    },
+    {
+      "id":"foundry-managed-memory","slug":"foundry-managed-memory","rank":5,"recommendation":"watch","priorityScore":70,"kind":"platform","category":"代理基础设施","title":"等待托管记忆证明长期可靠性","deck":"CRUD、TTL 与用户作用域让代理记忆可治理，但预览状态和维护成本仍挡住立即试用。","verdict":"继续观察","verifiedAt":"2026-07-20","timeToValue":"超过 60 分钟","evidenceLevel":"官方文档，真实效用不足","sourceStatus":"主窗口内更新",
+      "translation":{"sourceLanguage":"en","originalTitle":"Create and use memory in Foundry Agent Service (preview)","approach":"强调可治理操作和预览边界，不把跨会话记忆等同于可靠学习。"},"media":[],
+      "scores":{"immediate_workflow_impact":3,"ai_native_causality":5,"proven_utility":2,"workflow_reconfiguration":4,"evidence_quality":4,"learning_leverage":3},
+      "gates":{"availabilityConfirmed":true,"reproducibleTest":false,"reversibleTrial":true,"failures":["reproducible_test_missing"]},
+      "whyNow":"记忆可编辑、删除、设保留期并按用户隔离，是从一次性聊天走向连续工作流的必要基础设施。",
+      "workflow":{"before":"每次会话重新解释偏好和上下文","transition":"让代理写入有作用域、可删除的结构化记忆","after":"只加载相关记忆，并能纠正、过期和审计"},
+      "experiment":{"duration":"两周","steps":["等待 GA 或更轻量沙箱","只存三类稳定偏好","记录错误写入和人工纠正","比较说明时间与维护成本"],"successMetric":"重复说明时间下降且错误记忆不增加返工","stopCondition":"预览变更、错误记忆不可控或维护成本高于节省"},
+      "evidence":[{"label":"Microsoft Foundry Memory 文档","type":"official_documentation","url":"https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage","note":"预览条款、CRUD、TTL、作用域与 SDK"}],
+      "limitations":["仍为 Azure 预览","缺少长期错误记忆率、留存与维护成本数据"],"tags":["代理记忆","TTL","作用域","观察"]
+    }
+  ],
+  "noise":[
+    {"title":"只有安全审查入口标签的更新","reason":"缺少可复现设置、结果与失败边界，命中硬淘汰","returnWhen":"公开误报/漏报对照和可运行配置"},
+    {"title":"把仓库级活动量当成 ROI","reason":"PR 与评论数不能证明质量、周期或返工改善","returnWhen":"指标连接缺陷逃逸、审查周期和回滚率"},
+    {"title":"把模型目录当成稳定基础设施","reason":"GitHub Models 本周 brownout 且即将全面退役","returnWhen":"有明确 SLA、迁移路径和供应商退出预案"}
+  ],
+  "methodology":{"qualityGates":["原始来源可追溯；二手信源必须交叉验证","能力当前可获得，而不是只存在于宣传或封闭演示","能在真实任务上复现，并写清成功指标与失败边界","试验可逆，不用先迁移全部数据或工作流","立即采用还必须具备较强真实效用和证据质量"],"priorityRules":["能在一周内改善质量、速度或可靠性的变化优先","新发布可走快速试用通道，但不能绕过可获得、可复现、可逆三道门","改变任务单位、责任边界或成本结构的进展，高于功能堆叠","宁可少选，也不用低证据内容填满版面"]}
+}

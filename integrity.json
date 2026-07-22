@@ -1,0 +1,53 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "_headers": {
+      "bytes": 684,
+      "sha256": "489926a0598b116be8a475453767a3498e47de07cb57b4355bfabb01fe77bdd1"
+    },
+    "_redirects": {
+      "bytes": 82,
+      "sha256": "aa5d53c8e7e40b3ef3353c4c3eb1b8d26b96296a207225402ed978e09b6a3009"
+    },
+    "app.js": {
+      "bytes": 23469,
+      "sha256": "5ec3ef060eb5c9b5e31bd9fa36b01c486a9c52e49153f2c90684ba2bcb429c8b"
+    },
+    "core.js": {
+      "bytes": 17041,
+      "sha256": "9944b48f02c522a9e9a28e537f358b8b227c667e00c369bbb48b84cdd1ad5911"
+    },
+    "data/feed.json": {
+      "bytes": 13142,
+      "sha256": "2e6c75240444f273ee328ae9be36eff8ae6bdb2049e9bd07f55b8001486fd9c1"
+    },
+    "icons/mark.svg": {
+      "bytes": 422,
+      "sha256": "d97c75a25664c36f6f7d2d0803187a931adcd5b1753dad97cbdaa5d3304ff886"
+    },
+    "index.html": {
+      "bytes": 8300,
+      "sha256": "4008d34aa06da3e4e0b5e68b63aa03e3c9cdb2e7f16cf3b6077567b4dfae3e59"
+    },
+    "manifest.webmanifest": {
+      "bytes": 445,
+      "sha256": "494082c2278fce4cab03eb18f9de91f4f4fbc8d88e67efb54a52dd6a3380bf8a"
+    },
+    "navigation.js": {
+      "bytes": 1271,
+      "sha256": "40372f866a11d1325f154e6f45b1849c9179370895184390b52ecb8dbd0875f6"
+    },
+    "robots.txt": {
+      "bytes": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    "styles.css": {
+      "bytes": 24327,
+      "sha256": "38c13053190f483b6775312313aa50af45e81abd619b3fa200f833117aaabfc1"
+    },
+    "sw.js": {
+      "bytes": 10778,
+      "sha256": "d0d64599b66827fd5428ca3cfa619d8421a7a8fa73cf090a6e7672c0a55eeaf8"
+    }
+  }
+}

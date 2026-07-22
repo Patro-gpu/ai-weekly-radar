@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="真变化：每周筛选真正改变 AI 使用方式的进展，给出证据、优先级和可复现的工作流试验。">
+    <meta name="theme-color" content="#f4f0e6">
+    <meta name="feed-policy" content="published">
+    <title>真变化｜AI 使用进展周刊</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="./" aria-label="真变化首页">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>真变化</span>
+      </a>
+      <nav class="top-nav" aria-label="主要导航">
+        <a href="#weekly">本周筛选</a>
+        <a href="#methodology">筛选方法</a>
+        <button class="text-button" id="share-edition" type="button">分享本期</button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="edition-hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">每周 AI 使用进展</p>
+          <h1 id="page-title">少看发布，先看工作方式有没有变。</h1>
+          <p class="hero-deck">我们只保留能改善真实任务、证据可追溯、试验可复现的变化。英文前沿经过编辑转译成自然中文；每一条都说明为什么重要、怎么试、何时停止。</p>
+        </div>
+        <aside class="edition-note" aria-label="本期信息">
+          <div class="edition-status" id="edition-status">正在读取本期内容</div>
+          <dl>
+            <div><dt>期次</dt><dd id="edition-label">—</dd></div>
+            <div><dt>验证日期</dt><dd id="edition-date">—</dd></div>
+            <div><dt>方法版本</dt><dd id="method-version">—</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <div class="preview-notice" id="preview-notice" role="status" hidden>
+        <strong>这是方法预览。</strong>
+        <span>当前内容用于验证产品与筛选机制，不冒充本周外部新闻。自动周报首次成功运行后再发布真实条目。</span>
+      </div>
+
+      <section class="weekly-section" id="weekly" aria-labelledby="weekly-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">01 / 本周优先级</p>
+            <h2 id="weekly-title">先做什么，再看什么</h2>
+          </div>
+          <p id="result-summary" aria-live="polite">正在加载筛选结果…</p>
+        </div>
+
+        <div class="filter-panel" id="filters" aria-label="内容筛选" tabindex="-1">
+          <div class="filter-row">
+            <span class="filter-label" id="priority-label">优先级</span>
+            <div class="segmented-control" role="group" aria-labelledby="priority-label">
+              <button type="button" data-recommendation="all" aria-pressed="true">全部</button>
+              <button type="button" data-recommendation="adopt_now" aria-pressed="false">立即采用</button>
+              <button type="button" data-recommendation="test_this_week" aria-pressed="false">本周试用</button>
+              <button type="button" data-recommendation="watch" aria-pressed="false">继续观察</button>
+            </div>
+          </div>
+          <label class="select-field">
+            <span>工作类型</span>
+            <select id="category-filter">
+              <option value="all">全部类型</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span>搜索</span>
+            <input id="search-input" type="search" placeholder="搜索方法、场景或证据" autocomplete="off">
+          </label>
+          <button class="bookmark-filter" id="bookmark-filter" type="button" aria-pressed="false">
+            <span aria-hidden="true">◇</span> 只看收藏
+          </button>
+        </div>
+
+        <div class="reading-layout">
+          <div class="article-list" id="article-list" aria-busy="true">
+            <div class="skeleton-row"><span></span><div><i></i><b></b><em></em></div></div>
+            <div class="skeleton-row"><span></span><div><i></i><b></b><em></em></div></div>
+            <div class="skeleton-row"><span></span><div><i></i><b></b><em></em></div></div>
+          </div>
+
+          <aside class="judgment-rail" aria-labelledby="judgment-title">
+            <p class="rail-label">本周判断</p>
+            <h3 id="judgment-title">所处阶段</h3>
+            <p class="stage-name" id="edition-stage">—</p>
+            <p id="edition-thesis">正在加载本期核心判断。</p>
+            <div class="priority-key" aria-label="推荐优先级说明">
+              <div><span class="key-mark adopt"></span><strong>立即采用</strong><small>高证据，可迁移</small></div>
+              <div><span class="key-mark trial"></span><strong>本周试用</strong><small>快试验，先不迁移</small></div>
+              <div><span class="key-mark watch"></span><strong>继续观察</strong><small>方向重要，证据未满</small></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="noise-section" id="noise" aria-labelledby="noise-title">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker">02 / 主动丢弃</p>
+            <h2 id="noise-title">本周没有进入清单的内容</h2>
+          </div>
+          <p>拒绝理由比入选数量更能检验筛选质量。</p>
+        </div>
+        <div class="noise-list" id="noise-list"></div>
+      </section>
+
+      <section class="method-section" id="methodology" aria-labelledby="method-title">
+        <div class="method-intro">
+          <p class="section-kicker">03 / 公开方法</p>
+          <h2 id="method-title">分数只是排序，质量门槛决定能不能推荐。</h2>
+          <p>新发布只要能马上改善工作，可以更快进入试用；但无法获得、无法复现或风险不可逆，都会被降级。英文原文保留核验锚点，中文负责解释；必要截图和工作流图只服务于理解新用法。</p>
+        </div>
+        <div class="method-columns">
+          <div>
+            <h3>质量门槛</h3>
+            <ol id="quality-gates"></ol>
+          </div>
+          <div>
+            <h3>优先规则</h3>
+            <ol id="priority-rules"></ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>真变化</strong>不是 AI 新闻榜。它是一份面向真实工作的公开变更日志。</p>
+      <p>内容保留不确定性；涉及高风险决策时，请回到原始来源并进行专业复核。</p>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+      <div class="dialog-bar" role="toolbar" aria-label="阅读工具栏">
+        <span class="dialog-context">工作流变更说明</span>
+        <div class="reader-actions">
+          <button id="reader-share" type="button" aria-label="分享本文">分享</button>
+          <button id="reader-bookmark" type="button" aria-label="收藏本文" aria-pressed="false">收藏</button>
+          <button class="icon-button" id="close-dialog" type="button" aria-label="关闭详情">×</button>
+        </div>
+      </div>
+      <article id="detail-content"></article>
+    </dialog>
+
+    <div class="connection-status" id="connection-status" role="status" aria-live="polite" hidden></div>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <nav class="mobile-bottom-nav" aria-label="移动端导航">
+      <button type="button" data-mobile-nav="weekly" aria-current="page">本周</button>
+      <button type="button" data-mobile-nav="filters">筛选</button>
+      <button type="button" data-mobile-nav="bookmarks" aria-pressed="false">收藏</button>
+      <button type="button" data-mobile-nav="methodology">方法</button>
+    </nav>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">真变化</title>
+  <rect width="512" height="512" rx="104" fill="#f4f0e6"/>
+  <path d="M104 112h184c66 0 120 54 120 120v168H224c-66 0-120-54-120-120V112Z" fill="#342f2a"/>
+  <path d="M184 184h144v48H184zm0 88h104v48H184z" fill="#f4f0e6"/>
+  <path d="m328 272 80-80v208h-80V272Z" fill="#a83e32"/>
+</svg>

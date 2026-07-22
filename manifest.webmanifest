@@ -1,0 +1,19 @@
+{
+  "name": "真变化｜AI 使用进展周刊",
+  "short_name": "真变化",
+  "description": "每周筛选真正改变 AI 使用方式的进展。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#f4f0e6",
+  "icons": [
+    {
+      "src": "./icons/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
