@@ -3,7 +3,7 @@ import { validateFeed, validatePublishedFeed } from "./core.js";
 
 export const SHELL_CACHE_PREFIX = "true-shift-shell-";
 export const FEED_CACHE_PREFIX = "true-shift-feed-lkg-";
-export const SHELL_CACHE_NAME = "true-shift-shell-97e0b2a3b5be1b037738404b60382e3fc47f2c948b169215da2b09d04a5df06e";
+export const SHELL_CACHE_NAME = "true-shift-shell-6421ccb9fad2599f9f042d799145eb5900cb05faefa49954fefa8ae2bfa3208b";
 export const FEED_POLICY = "published";
 export const FEED_CACHE_NAME = `${FEED_CACHE_PREFIX}${FEED_POLICY}-v1`;
 export const SHELL_ASSETS = [
